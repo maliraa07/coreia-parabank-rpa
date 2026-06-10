@@ -1,0 +1,35 @@
+================================================================================
+EVIDÊNCIA DE EXECUÇÃO — Automação RPA ParaBank Bill Pay
+Candidata: Maria Fernanda Lira
+Data da execução: 08/06/2026
+================================================================================
+
+[21:23:13] Lendo planilha: pagamentos_parabank_teste_rpa.xlsx
+[21:23:14] 5 pagamento(s) encontrado(s).
+[21:23:14] Inicializando navegador Chrome...
+[21:23:15] Criando novo usuário no ParaBank...
+[21:23:18] Usuário criado: rpa_user_1780964597
+[21:23:18] Realizando login...
+[21:23:18] Login realizado com sucesso.
+[21:23:18] Processando pagamento 1/5: North Telecom
+[21:23:20] Resultado: SUCESSO | North Telecom | Bill Payment to North Telecom in the amount of $145.90 from account 55635 was successful.
+[21:23:20] Processando pagamento 2/5: West Energy Services
+[21:23:22] Resultado: SUCESSO | West Energy Services | Bill Payment to West Energy Services in the amount of $320.45 from account 55635 was successful.
+[21:23:22] Processando pagamento 3/5: Blue Water Supply
+[21:23:24] Resultado: SUCESSO | Blue Water Supply | Bill Payment to Blue Water Supply in the amount of $87.30 from account 55635 was successful.
+[21:23:24] Processando pagamento 4/5: Metro Internet Group
+[21:23:27] Resultado: SUCESSO | Metro Internet Group | Bill Payment to Metro Internet Group in the amount of $129.99 from account 55635 was successful.
+[21:23:27] Processando pagamento 5/5: Central Office Rent
+[21:23:28] Resultado: ERRO | Central Office Rent | The account numbers do not match.
+[21:23:28] Resultados salvos em: resultado_execucao.xlsx
+[21:23:28] ==================================================
+[21:23:28] RESUMO DA EXECUÇÃO
+[21:23:28] Total processado: 5
+[21:23:28] Total com sucesso: 4
+[21:23:28] Total com erro: 1
+[21:23:28] ==================================================
+[21:23:31] Navegador encerrado.
+
+================================================================================
+Observação: o erro na linha 5 é esperado — account (500600) ≠ verify_account (999999).
+================================================================================
